@@ -18,11 +18,11 @@
                 ]
             ]
         ],
-        "timestamp": "2026-12-15T11:05:32.857747",
         "meta": {
-            "nf-test": "0.9.5",
-            "nextflow": "25.10.4"
-        }
+            "nf-test": "0.9.3",
+            "nextflow": "26.04.4"
+        },
+        "timestamp": "2026-12-15T11:32:02.261121"
     },
     "BEDTOOLS_BIGWIG - zero coverage succeeds without a track": {
         "content": [
@@ -35,10 +35,10 @@
                 ]
             ]
         ],
-        "timestamp": "2026-12-15T11:05:52.719489",
         "meta": {
-            "nf-test": "0.9.5",
-            "nextflow": "25.10.4"
-        }
+            "nf-test": "0.9.3",
+            "nextflow": "26.04.4"
+        },
+        "timestamp": "2026-12-15T11:32:04.930871"
     }
 }
