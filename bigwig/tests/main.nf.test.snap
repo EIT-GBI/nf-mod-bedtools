@@ -8,12 +8,37 @@
                     },
                     "test.bw:md5,76f182be46a24b83743768b449939c03"
                 ]
+            ],
+            [
+                [
+                    {
+                        "id": "test"
+                    },
+                    "test.bigwig_status.tsv:md5,68e3565399a492e5beb9c4debde64100"
+                ]
             ]
         ],
+        "timestamp": "2026-12-15T11:05:32.857747",
         "meta": {
-            "nf-test": "0.9.3",
-            "nextflow": "26.04.6"
-        },
-        "timestamp": "2026-09-17T13:38:05.892527"
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.4"
+        }
+    },
+    "BEDTOOLS_BIGWIG - zero coverage succeeds without a track": {
+        "content": [
+            [
+                [
+                    {
+                        "id": "empty"
+                    },
+                    "empty.bigwig_status.tsv:md5,b016ae345d9487870180be737a267d3c"
+                ]
+            ]
+        ],
+        "timestamp": "2026-12-15T11:05:52.719489",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.4"
+        }
     }
 }
